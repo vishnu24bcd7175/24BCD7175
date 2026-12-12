@@ -3,188 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create Account - WBT L4-L5 Q2</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Login Form - WBT L4-L5 Q1</title>
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome v4 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="form-center-wrapper">
-        <form class="signup-form" action="#" method="post" enctype="multipart/form-data">
-            <div class="form-header">
-                <h1>Create Account</h1>
-            </div>
+    <div class="page-wrapper">
+        <div class="login-card">
+            <h1 class="login-title">Login</h1>
 
-            <div class="form-body">
-                <div class="horizontal-group">
-                    <div class="form-group left">
-                        <label for="firstname" class="label-title">First name *</label>
+            <form action="#" method="post" class="login-form">
+                <div class="input-group">
+                    <label for="username" class="input-label">Username</label>
+                    <div class="input-field">
+                        <i class="fa fa-user-o input-icon" aria-hidden="true"></i>
                         <input
                             type="text"
-                            id="firstname"
-                            name="firstname"
-                            class="form-input"
-                            placeholder="enter your first name"
+                            id="username"
+                            name="username"
+                            placeholder="Type your username"
                             required
-                        />
-                    </div>
-                    <div class="form-group right">
-                        <label for="lastname" class="label-title">Last name</label>
-                        <input
-                            type="text"
-                            id="lastname"
-                            name="lastname"
-                            class="form-input"
-                            placeholder="enter your last name"
-                        />
+                        >
                     </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="email" class="label-title">Email*</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        class="form-input"
-                        placeholder="enter your email"
-                        required
-                    />
-                </div>
-
-                <div class="horizontal-group">
-                    <div class="form-group left">
-                        <label for="password" class="label-title">Password *</label>
+                <div class="input-group">
+                    <label for="password" class="input-label">Password</label>
+                    <div class="input-field">
+                        <i class="fa fa-lock input-icon" aria-hidden="true"></i>
                         <input
                             type="password"
                             id="password"
                             name="password"
-                            class="form-input"
-                            placeholder="enter your password"
+                            placeholder="Type your password"
                             required
-                        />
-                    </div>
-                    <div class="form-group right">
-                        <label for="confirm-password" class="label-title">Confirm Password *</label>
-                        <input
-                            type="password"
-                            id="confirm-password"
-                            name="confirm-password"
-                            class="form-input"
-                            placeholder="enter your password again"
-                            required
-                        />
+                        >
                     </div>
                 </div>
 
-                <div class="horizontal-group">
-                    <div class="form-group left">
-                        <label class="label-title">Gender:</label>
-                        <div class="option-group">
-                            <label class="ui-radio">
-                                <input type="radio" name="gender" value="male" />
-                                <span class="radio-mark"></span>
-                                <span>Male</span>
-                            </label>
-                            <label class="ui-radio">
-                                <input type="radio" name="gender" value="female" />
-                                <span class="radio-mark"></span>
-                                <span>Female</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="form-group right">
-                        <label class="label-title">Hobbies</label>
-                        <div class="option-group">
-                            <label class="ui-checkbox">
-                                <input type="checkbox" name="hobbies" value="music" />
-                                <span class="checkmark"></span>
-                                <span>Music</span>
-                            </label>
-                            <label class="ui-checkbox">
-                                <input type="checkbox" name="hobbies" value="sports" />
-                                <span class="checkmark"></span>
-                                <span>Sports</span>
-                            </label>
-                            <label class="ui-checkbox">
-                                <input type="checkbox" name="hobbies" value="travel" />
-                                <span class="checkmark"></span>
-                                <span>Travel</span>
-                            </label>
-                            <label class="ui-checkbox">
-                                <input type="checkbox" name="hobbies" value="movies" />
-                                <span class="checkmark"></span>
-                                <span>Movies</span>
-                            </label>
-                        </div>
-                    </div>
+                <div class="forgot-row">
+                    <a href="#" class="forgot-link">Forgot password?</a>
                 </div>
 
-                <div class="horizontal-group">
-                    <div class="form-group left">
-                        <label for="source-income" class="label-title">Source of Income</label>
-                        <select class="form-input" id="source-income" name="source-income">
-                            <option value="employed" selected>Employed</option>
-                            <option value="self-employed">Self-Employed</option>
-                            <option value="business">Business</option>
-                            <option value="student">Student</option>
-                            <option value="unemployed">Unemployed</option>
-                        </select>
-                    </div>
+                <button type="submit" class="login-btn">LOGIN</button>
+            </form>
 
-                    <div class="form-group right">
-                        <label for="income-range" class="label-title">Income</label>
-                        <div class="range-wrapper">
-                            <input
-                                type="range"
-                                id="income-range"
-                                name="income"
-                                min="0"
-                                max="100"
-                                step="5"
-                                value="20"
-                                oninput="document.getElementById('income-badge').textContent = this.value + 'K'"
-                            />
-                            <span id="income-badge" class="range-badge">20K</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="horizontal-group">
-                    <div class="form-group left">
-                        <label for="profile-pic" class="label-title">Upload Profile Picture</label>
-                        <input
-                            type="file"
-                            id="profile-pic"
-                            name="profile-pic"
-                            class="file-input"
-                            accept="image/*"
-                        />
-                    </div>
-
-                    <div class="form-group right">
-                        <label for="age" class="label-title">Age</label>
-                        <input
-                            type="number"
-                            id="age"
-                            name="age"
-                            class="form-input"
-                            value="18"
-                            min="1"
-                            max="120"
-                        />
-                    </div>
-                </div>
-
-                <div class="form-group">
-                    <label for="bio" class="label-title">Bio</label>
-                    <textarea id="bio" name="bio" class="form-input bio-textarea" rows="4"></textarea>
+            <div class="social-section">
+                <p class="signup-prompt">Or Sign Up Using</p>
+                <div class="social-icons">
+                    <a href="#" class="social-btn facebook" aria-label="Sign up using Facebook">
+                        <i class="fa fa-facebook" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="social-btn twitter" aria-label="Sign up using Twitter">
+                        <i class="fa fa-twitter" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="social-btn google" aria-label="Sign up using Google">
+                        <i class="fa fa-google" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
 
-            <div class="form-footer">
-                <button type="submit" class="btn-create">Create</button>
+            <div class="bottom-signup">
+                <p class="signup-prompt">Or Sign Up Using</p>
+                <a href="#" class="signup-link">SIGN UP</a>
             </div>
-        </form>
+        </div>
     </div>
 </body>
 </html>
